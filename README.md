@@ -15,7 +15,7 @@
 
 - 🌱 I’m currently learning **Next js, SQL, mantine UI**
 
-- 💬 Ask me about **Javascript, React, Typescript, Next, Node, Express, MongoDB, Tailwind**
+- 💬 Ask me about **Javascript, React, Typescript, Next, Node, Express, MongoDB, Tailwind, React Native**
   
 - Familiar with **C, Python**
 
