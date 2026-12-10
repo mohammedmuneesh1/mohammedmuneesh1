@@ -10,14 +10,14 @@
 
 - ⚠️ **Currently seeking employment opportunities in the tech industry.**
 - 🏫 **Learning Next.js at the moment.**
-- ⛏️ **I have 10 months of professional experience, including 4 months on a contract basis and 6 months as an intern**🔨
-- 🔭 I’m currently working on **Association Management System     [Live Project]**
+- ⛏️ **I have 2 Years of Professional Experience as full stack developer**🔨
+- 🔭 I’m currently working on **ERP Software**
 
-- 🌱 I’m currently learning **Next js, SQL**
+- 🌱 I’m currently learning **Next js, SQL, mantine UI**
 
-- 💬 Ask me about **Javascript, React, Node, Express, MongoDB, Tailwind**
+- 💬 Ask me about **Javascript, React, Typescript, Next, Node, Express, MongoDB, Tailwind**
   
-- Familiar with **C, Typescript, Nextjs**
+- Familiar with **C, Python**
 
 - 👯 I’m looking to collaborate on **open sources**
    
